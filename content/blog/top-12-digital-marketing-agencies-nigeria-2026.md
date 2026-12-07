@@ -5,7 +5,7 @@ description: "The top 12 digital marketing agencies in Nigeria for 2026, includi
 date: "2026-11-27"
 author: "Editorial Team"
 category: Digital Marketing
-featuredImage: 
+featuredImage: https://marketingedge.com.ng/wp-content/uploads/2025/08/marketing-agency-services.jpg
 ---
 
 # Top 12 Digital Marketing Agencies in Nigeria for 2026
